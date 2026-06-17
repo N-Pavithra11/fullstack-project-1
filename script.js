@@ -1,0 +1,1 @@
+console.log("Responsive Frontend Interface Loaded Successfully");
